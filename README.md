@@ -17,4 +17,6 @@
 
 首页四个入口：刷单词、识词检测、单词听写、词汇量。
 
-[详情请查看](https://github.com/)
+![托壳单词](https://github.com/TrillGates/sob-release/blob/main/token-dict-doc/images/qrcode.jpeg)
+
+[详情请查看]([https://github.com/](https://github.com/TrillGates/sob-release/blob/main/token-dict-doc/%E6%89%98%E5%A3%B3%E5%8D%95%E8%AF%8D.md))
